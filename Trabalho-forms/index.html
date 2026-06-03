@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=7, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <script defer src="js/javascript.js"></script>
+</head>
+<body class="body">
+    <br><h1 class="h1 text-white fs-1">Vestibulinho ETEC</h1>
+    <br><h2 class="h2 text-white fs-2">Bem Vindo as incrições do Vestibulhino ETEC</h2>
+    <p class="p fs-6">
+        Na ETEC você pode realizar o seu sonho de possuir o curso técnico que sempre desejou, então não perca essa chance e se inscreva agora!!!
+    </p>
+    <div class="form-pai">
+        <div class="form-filho">
+            <div class="text-white fw-bold fs-2">Ficha de Inscrição</div>
+                <form action="" method="post">
+                    <div class="row">
+                        <div class="col-md-12">
+                        <label for="" class="fw-bold text-white fs-6">Nome</label>
+                        <input type="text" placeholder="DIGITE O SEU NOME COMPLETO" maxlength="200" name="Nome" id="Nome" class="form-control" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="" class="fw-bold text-white fs-6">Data de Nascimento</label>
+                        <input type="date" id="Data" name="Data" required class="form-control">
+                    </div>
+                    <div class="col-md-5">
+                        <label for="" class="fw-bold text-white fs-6">CPF</label>
+                        <input type="text" placeholder="000.000.000-00" name="Cpf" id="Cpf" maxlength="14" class="form-control" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="" class="fw-bold text-white fs-6">Gênero</label>
+                        <select name="Genero" id="Genero" class="form-select" required>
+                            <option value="">Selecionar</option>
+                            <option value="1">Masculino</option>
+                            <option value="2">Feminino</option>
+                            <option value="3">Outro</option>
+                        </select>
+                    </div>
+                    <div class="col-md">
+                        <label for="" class="fw-bold text-white fs-6">Escolaridade</label>
+                        <select name="Escolaridade" id="Escolaridade" class="form-select" required>
+                            <option value="">Selecionar</option>
+                            <option value="1">Ensino Superior Completo</option>
+                            <option value="2">Ensino Superior Incompleto</option>
+                            <option value="3">Ensino Médio Completo</option>
+                            <option value="4">Ensino Médio Incompleto</option>
+                            <option value="5">Ensino Fundamental II Completo</option>
+                            <option value="6">Ensino Fundamental II Incompleto</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="" class="fw-bold text-white fs-6">Estado Civil</label>
+                        <select name="Estado civil" id="Estado civil" class="form-select" required>
+                            <option value="">Selecionar</option>
+                            <option value="1">Solteiro(A)</option>
+                            <option value="2">Casado(A)</option>
+                            <option value="3">Divorciado(A)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <label for="" class="fw-bold text-white fs-6">Estado</label>
+                        <input type="text" placeholder="Digite o Estado" name="Estado" id="Estado" class="form-control" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="" class="fw-bold text-white fs-6">Cidade</label>
+                        <input type="text" placeholder="Digite a Cidade" name="Cidade" id="Cidade" class="form-control" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="" class="fw-bold text-white fs-6">Municipio</label>
+                        <input type="text" placeholder="Digite o Municipio" name="Municipio" id="Municipio" class="form-control" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="" class="fw-bold text-white fs-6">Cep</label>
+                        <input type="text" placeholder="00000-000" maxlength="8" name="Cep" id="Cep" class="form-control" required>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md">
+                        <label for="" class="fw-bold text-white fs-6">Selecione a Unidade Etec</label>
+                        <select name="Etec" id="Etec" class="form-select" required>
+                            <option value="">Selecionar</option>
+                            <option value="1">Etec Embu das Artes</option>
+                            <option value="2">Etec Jardim ângela</option>
+                            <option value="3">Etec Albert Einstein</option>
+                            <option value="4">Etec São Paulo</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row">
+                    <div>
+                        <label for="" class="fw-bold text-white fs-6">Selecione o Curso</label>
+                        <select name="Curso" id="Curso" class="form-select" required>
+                        <option value="">Selecionar</option>
+                        <option value="1">Desenvolvimento de Sistemas</option>
+                        <option value="2">Logística</option>
+                        <option value="3">Redes E Computadores</option>
+                        <option value="4">Adiministração</option>
+                        <option value="5">Contabilidade</option>
+                        <option value="6">Informática</option>
+                        <option value="7">Eletroeletônica</option>
+                        <option value="8">Ensino Médio com Desenvolvimento de Sistemas</option>
+                        <option value="9">Ensino Médio com Redes E Computadores</option>
+                        <option value="10">Ensino Médio com Adiministração</option>
+                        <option value="11">Ensino Médio com Automação Industrial</option>
+                    </select>
+                    </div>
+                </div>   
+                    <div class="row">
+                        <div class="col-md-12">
+                            <label for="" class="fw-bold text-white fs-6">Email</label>
+                            <input type="text" placeholder="@gmail.com / @hotmail.com"  name="Email" id="Email"class="form-control" required> 
+                        </div>
+                    </div> 
+                    <div class="row">
+                        <div class="col-md-12">
+                            <label for="" class="fw-bold text-white fs-6">Repita o Email</label>
+                            <input type="text" placeholder="@gmail.com / @hotmail.com"  name="Email" id="Email"class="form-control" required> 
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <label for="" class="fw-bold text-white fs-6">Senha</label>
+                            <input type="text" placeholder="Crie uma nova senha" nome="Senha" id="Senha" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="" class="fw-bold text-white fs-6">Repita a Senha</label>
+                            <input type="text" placeholder="Crie uma nova senha" nome="Senha" id="Senha" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="mt-3 d-flex justify-content-start gap-2">
+                        <button type="button" class="btn btn-primary" onclick="Enviar()">Enviar</button>
+                        <button type="reset" class="btn btn-secondary" onclick="Limpar()">Limpar</button>
+                    </div>
+            </form>
+        </div>
+    </div>
+    <br>
+    <ul>
+        <li><a href="https://vestibulinho.etec.sp.gov.br/home/" class="a">Saiba mais Sobre</a></li> 
+    </ul>
+    <ul>
+        <li><a href="https://vestibulinho.etec.sp.gov.br/fale-conosco/" class="a">Contato</a></li>
+    </ul>
+    <ul>
+        <li><a href="https://www.cps.sp.gov.br/etec/" class="a">Menu Principal</a></li>
+    </ul>
+</body>
+</html>
